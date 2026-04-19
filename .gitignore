@@ -1,0 +1,4 @@
+.tmp/
+.hive/
+.ignore
+.env
